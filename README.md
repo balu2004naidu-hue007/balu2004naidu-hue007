@@ -2,15 +2,23 @@
 
 # Balaji Naidu V
 
-**Electronics & Communication Engineering undergraduate** · Embedded systems · Digital design · Automotive software
+**Electronics & Communication Engineering undergraduate** · Embedded firmware · FPGA and PCB design · Automotive software
 
-I build and validate laptop-based and embedded-software projects across kernel mechanisms, RISC-V RTL, automotive networks, fault diagnosis, and edge-AI prototypes.
+I design electronics and write firmware for systems that need to recover from faults. My projects range from a CubeSat computer and a Cortex-M microkernel to RISC-V peripherals, automotive networks and edge AI.
 
 **Open to:** Embedded Systems / Firmware internships, Graduate Engineer Trainee (GET) opportunities, and entry-level ECE roles.
 
 [Email](mailto:balu2004naidu@gmail.com) · [Try the interactive MICROKERNEL-X lab](https://balu2004naidu-hue007.github.io/MICROKERNEL-X/live.html) · [Browse all repositories](https://github.com/balu2004naidu-hue007?tab=repositories)
 
-## Featured projects
+## Flagship project · [OBC6B — Fault-tolerant CubeSat computer](https://github.com/balu2004naidu-hue007/OBC6B)
+
+What happens when one processor disagrees with the other two? In my OpenEDA 6B design, an iCE40 FPGA compares replies from three STM32G431 processors. It can isolate a faulty processor, restart it and check its replies before letting it rejoin.
+
+The design spans **four KiCad boards** with redundant power converters and a 256-byte ECC store. A simulated 90-day mission tested recovery. A separate test exposed a limit of majority voting when all three processors received the same false input. Physical testing and peak power verification remain open.
+
+[View schematics](https://github.com/balu2004naidu-hue007/OBC6B/blob/main/OBC6B-J-Schematics.pdf) · [Review slides](https://github.com/balu2004naidu-hue007/OBC6B/blob/main/OBC6B-Review.pdf) · [Demo video](https://github.com/balu2004naidu-hue007/OBC6B/blob/main/OBC6B-Demo.mp4) · [Hardware checks](https://github.com/balu2004naidu-hue007/OBC6B/blob/main/HARDWARE.md)
+
+## Other featured projects
 
 | Project | Area | What I built |
 |---|---|---|
@@ -30,14 +38,15 @@ I build and validate laptop-based and embedded-software projects across kernel m
 
 **Languages:** C · C++ · Python · SystemVerilog
 
-**Tools & platforms:** ESP-IDF · CMake · GCC · Clang/LLD · Icarus Verilog · GTKWave · QEMU · Git · GitHub Actions · HTML/CSS/JavaScript
+**Tools & platforms:** KiCad · STM32 · iCE40 · Yosys · nextpnr · ESP-IDF · CMake · GCC · Clang/LLD · Icarus Verilog · GTKWave · QEMU · Git · GitHub Actions · HTML/CSS/JavaScript
 
-**Engineering areas:** Embedded C · RTOS concepts · RISC-V · DMA · RTL simulation and verification · CAN · ECU diagnostics · Fault detection and recovery · Edge AI
+**Engineering areas:** PCB layout · FPGA design · Fault-tolerant systems · Embedded C · RTOS concepts · RISC-V · DMA · RTL simulation and verification · CAN · ECU diagnostics · Fault detection and recovery · Edge AI
 
 ## Selected validation evidence
 
 | Project | Recorded software/simulation evidence |
 |---|---|
+| [OBC6B](https://github.com/balu2004naidu-hue007/OBC6B) | All four boards passed configured KiCad ERC and DRC checks. The ECC simulation corrected **3,328 single-bit errors** and detected **19,968 double-bit errors**. [ECC test log](https://github.com/balu2004naidu-hue007/OBC6B/blob/main/jtests/store_test.log) · [Mission results](https://github.com/balu2004naidu-hue007/OBC6B/blob/main/jtests/mission.log) · [Power assumptions](https://github.com/balu2004naidu-hue007/OBC6B/blob/main/evidence/power.csv) |
 | [RISC-V DMA Controller](https://github.com/balu2004naidu-hue007/riscv-dma-controller) | **26 Python reference-model tests passed; 8 extended RTL scenarios passed;** arbiter, firmware build, and PicoRV32 integration simulation passed. [Validation record](https://github.com/balu2004naidu-hue007/riscv-dma-controller/blob/main/docs/current_validation.md) · [CPU-vs-DMA simulator-cycle chart](https://github.com/balu2004naidu-hue007/riscv-dma-controller/blob/main/docs/evidence/cpu_vs_dma_simulator_cycles.svg) |
 | [MICROKERNEL-X](https://github.com/balu2004naidu-hue007/MICROKERNEL-X) | **1,000 register-preservation checks passed; 2,002 ARM/QEMU context switches** recorded, alongside host and dashboard checks. [GitHub Actions](https://github.com/balu2004naidu-hue007/MICROKERNEL-X/actions) |
 | [APB SPI Controller (SPI-X)](https://github.com/balu2004naidu-hue007/apb-spi-controller) | **10 Python tests passed;** C driver/demo checks, Verilator lint, integrated and paired SPI simulations, bounded FIFO formal checks, synthesis and target-flow checks passed. Icarus creates a fresh image but crashes on exit; VVP runs it successfully. [Validation report](https://github.com/balu2004naidu-hue007/apb-spi-controller/blob/main/docs/validation_report.md) |
