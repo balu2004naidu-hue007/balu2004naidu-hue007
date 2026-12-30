@@ -8,7 +8,7 @@ I design electronics and write firmware for systems that need to recover from fa
 
 **Open to:** Embedded Systems / Firmware internships, Graduate Engineer Trainee (GET) opportunities, and entry-level ECE roles.
 
-[Email](mailto:balu2004naidu@gmail.com) · [Try the interactive MICROKERNEL-X lab](https://balu2004naidu-hue007.github.io/MICROKERNEL-X/live.html) · [Browse all repositories](https://github.com/balu2004naidu-hue007?tab=repositories)
+[**Engineering portfolio**](https://balu2004naidu-hue007.github.io/) · [Interactive demos](https://balu2004naidu-hue007.github.io/#lab) · [Download a résumé](https://balu2004naidu-hue007.github.io/#resumes) · [Email](mailto:balu2004naidu@gmail.com) · [Try the interactive MICROKERNEL-X lab](https://balu2004naidu-hue007.github.io/MICROKERNEL-X/live.html) · [Browse all repositories](https://github.com/balu2004naidu-hue007?tab=repositories)
 
 ## Flagship project · [OBC6B — Fault-tolerant CubeSat computer](https://github.com/balu2004naidu-hue007/OBC6B)
 
@@ -17,6 +17,16 @@ What happens when one processor disagrees with the other two? In my OpenEDA 6B d
 The design spans **four KiCad boards** with redundant power converters and a 256-byte ECC store. A simulated 90-day mission tested recovery. A separate test exposed a limit of majority voting when all three processors received the same false input. Physical testing and peak power verification remain open.
 
 [View schematics](https://github.com/balu2004naidu-hue007/OBC6B/blob/main/OBC6B-J-Schematics.pdf) · [Review slides](https://github.com/balu2004naidu-hue007/OBC6B/blob/main/OBC6B-Review.pdf) · [Demo video](https://github.com/balu2004naidu-hue007/OBC6B/blob/main/OBC6B-Demo.mp4) · [Hardware checks](https://github.com/balu2004naidu-hue007/OBC6B/blob/main/HARDWARE.md)
+
+## Explore the projects
+
+| Try it | What to look for |
+|---|---|
+| [Mission replay](https://balu2004naidu-hue007.github.io/OBC6B-J-Twin.html) · [3D board explorer](https://balu2004naidu-hue007.github.io/Board-Explorer.html) | Compare one bad reply with a false input shared by all three processors. |
+| [DMA cycle comparison](https://balu2004naidu-hue007.github.io/#lab-dma) | See where the CPU wins and where DMA saves cycles in the recorded simulation. |
+| [SPI waveform](https://balu2004naidu-hue007.github.io/#lab-spi) | Change modes and follow the sampling edge. |
+| [CAN error counter](https://balu2004naidu-hue007.github.io/#lab-can) · [Fault recovery](https://balu2004naidu-hue007.github.io/#lab-fault) | Try Bus-Off and bounded retries in simplified browser models. |
+| [Sugarcane prototype](https://balu2004naidu-hue007.github.io/#sugar) | Inspect the electronics and OLED output. Accuracy against physical reference measurements remains open. |
 
 ## Other featured projects
 
@@ -55,4 +65,4 @@ The design spans **four KiCad boards** with redundant power converters and a 256
 
 ## Validation scope
 
-These results are software tests and simulations, not proof of production readiness or physical-hardware performance. MICROKERNEL-X still needs physical Cortex-M validation; the RISC-V DMA controller has not been synthesized or tested on an FPGA; SPI-X has an Icarus compiler shutdown anomaly after image generation and still needs full CDC/MTBF sign-off; AutoCore and AIBARS are software simulations; and the industrial-monitoring ML workflow uses synthetic data. Each repository documents its setup, evidence, and limitations.
+Results below the project descriptions come from software tests, simulations or design checks. The sugarcane photos document assembly and one displayed prediction. MICROKERNEL-X still needs physical Cortex-M validation; the RISC-V DMA controller has not been synthesized or tested on an FPGA; SPI-X has an Icarus compiler shutdown anomaly after image generation and still needs full CDC/MTBF sign-off; AutoCore and AIBARS are software simulations; and the industrial-monitoring ML workflow uses synthetic data. Each repository documents its setup, evidence, and limitations.
